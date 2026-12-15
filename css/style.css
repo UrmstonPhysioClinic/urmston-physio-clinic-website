@@ -706,3 +706,14 @@ footer { background: #131317; padding: 4rem 0 2rem; }
   .condition-hero-content .divider { margin: 1rem 0; }
   .condition-hero-content p { margin-bottom: 1.5rem; }
 }
+
+/* Pricing page: help line and other prices list */
+.price-help { text-align: center; font-size: 0.86rem; color: var(--grey-mid); margin-top: 1.5rem; }
+.price-help a { color: var(--purple); font-weight: 600; }
+.price-other { margin-top: 2.5rem; background: var(--white); border: 1px solid var(--grey-light); border-radius: 4px; padding: 2rem 2.5rem; }
+.price-other h2 { font-size: 1.3rem; margin-bottom: 0.75rem; }
+.price-other .fee-list li { align-items: baseline; padding: 0.85rem 0; }
+.price-other .fee-name { display: block; color: var(--charcoal); font-size: 0.92rem; margin-bottom: 0.15rem; white-space: normal; }
+.price-other .fee-list a { color: var(--purple); font-weight: 600; }
+.price-other .fee-link { white-space: nowrap; font-size: 0.9rem; }
+@media (max-width: 480px) { .price-other { padding: 1.5rem 1.25rem; } }
